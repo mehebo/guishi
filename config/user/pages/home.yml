@@ -9,15 +9,15 @@ categories:
     icon: fas fa-presentation
     sites:
       - name: 自助商城一
-        url: http://77777.name/
+        url: https://77777.name/
         icon: fas fa-file-powerpoint
         description: 77777.name
       - name: 自助商城二
-        url: http://88888.name/
+        url: https://88888.name/
         icon: fas fa-file-powerpoint
         description: 88888.name
       - name: 自助商城三
-        url: http://99999.name/
+        url: https://99999.name/
         icon: fas fa-file-powerpoint
         description: 99999.name
 
